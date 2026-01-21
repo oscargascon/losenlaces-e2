@@ -1,0 +1,12 @@
+.navbar-brand img {
+    width: 5rem;
+}
+
+body {
+    padding-top: 7rem;
+    font-family: 'Roboto', serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Oswald', sans-serif;
+}
